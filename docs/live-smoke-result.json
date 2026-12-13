@@ -1,0 +1,312 @@
+{
+  "fixture_type": "synthetic typed; not handwritten accuracy validation",
+  "models": [
+    "qwen2.5:7b",
+    "qwen2.5vl:3b",
+    "nomic-embed-text"
+  ],
+  "elapsed_seconds": 364.7,
+  "ocr_teacher_marks_match": true,
+  "test_id": "25e2241d-ee5b-4e38-8111-8264883943c3",
+  "submission_id": "6e6ad9f1-7c48-4291-b1c3-ae98f577cd69",
+  "ocr_pages": [
+    {
+      "page": 1,
+      "text": "SOFTWARE PROJECT MANAGEMENT / DEMONSTRATION\n\nSynthetic evaluated answer sheet\n\nTYPED TEST FIXTURE - NOT A HANDWRITTEN ACCURACY TEST\n\nQuestion 1(a)\n\nThe Waterfall model works in sequential phases. First the requirements are collected. Next the software is designed and implemented. However, the phases can always be completed in any random order without affecting the result.\n\nTeacher-awarded marks: 5 / 10\n\nEDUNA / Original synthetic fixture - not an actual examination or student record",
+      "warnings": [],
+      "answers": [
+        {
+          "number": "1(a)",
+          "text": "The Waterfall model works in sequential phases. First the requirements are collected. Next the software is designed and implemented. However, the phases can always be completed in any random order without affecting the result.",
+          "teacher_marks": 5
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "text": "Finding risks early helps the team prepare. A developer may be absent, so documentation and cross-training can reduce the impact. The team can prepare a backup staffing plan.",
+      "warnings": [],
+      "answers": [
+        {
+          "number": "1(b)",
+          "text": "Finding risks early helps the team prepare. A developer may be absent, so documentation and cross-training can reduce the impact. The team can prepare a backup staffing plan.",
+          "teacher_marks": 4
+        }
+      ]
+    }
+  ],
+  "ocr_answers": [
+    {
+      "number": "1(a)",
+      "text": "The Waterfall model works in sequential phases. First the requirements are collected. Next the software is designed and implemented. However, the phases can always be completed in any random order without affecting the result.",
+      "teacher_marks": 5,
+      "page_numbers": [
+        1
+      ]
+    },
+    {
+      "number": "1(b)",
+      "text": "Finding risks early helps the team prepare. A developer may be absent, so documentation and cross-training can reduce the impact. The team can prepare a backup staffing plan.",
+      "teacher_marks": 4,
+      "page_numbers": [
+        2
+      ]
+    }
+  ],
+  "reviewed_answers": [
+    {
+      "number": "1(a)",
+      "text": "The Waterfall model works in sequential phases. First the requirements are collected. Next the software is designed and implemented. However, the phases can always be completed in any random order without affecting the result.",
+      "teacher_marks": 5,
+      "page_numbers": [
+        1
+      ]
+    },
+    {
+      "number": "1(b)",
+      "text": "Finding risks early helps the team prepare. A developer may be absent, so documentation and cross-training can reduce the impact. The team can prepare a backup staffing plan.",
+      "teacher_marks": 4,
+      "page_numbers": [
+        2
+      ]
+    }
+  ],
+  "question_draft": {
+    "title": "SOFTWARE PROJECT MANAGEMENT / DEMONSTRATION",
+    "branch": "EDUNA",
+    "semester": 1,
+    "questions": [
+      {
+        "number": "1(a)",
+        "text": "Explain the Waterfall model, including its phases and one limitation. [10 marks]",
+        "max_marks": 10.0,
+        "expected_answer": "Sequential, phase-oriented development: 2 marks. Requirements, design, implementation, testing, deployment and maintenance: 6 marks (1 per phase). One limitation with explanation, such as costly changes after requirements are fixed: 2 marks.",
+        "topic": ""
+      },
+      {
+        "number": "1(b)",
+        "text": "Explain why identifying project risks early is useful. Give one example. [5 marks]",
+        "max_marks": 5.0,
+        "expected_answer": "Identify uncertainty before it becomes an issue: 1 mark. Assess likelihood and impact: 1 mark. Plan mitigation or contingency: 2 marks. Relevant example: 1 mark.",
+        "topic": ""
+      }
+    ]
+  },
+  "report": [
+    {
+      "question": {
+        "number": "1(a)",
+        "text": "Explain the Waterfall model, including its phases and one limitation.",
+        "max_marks": 10.0,
+        "expected_answer": "Sequential progression (2). Requirements, design, implementation, testing, deployment, maintenance (6). Explain a limitation such as expensive late changes (2).",
+        "topic": "Waterfall model"
+      },
+      "answer": {
+        "number": "1(a)",
+        "text": "The Waterfall model works in sequential phases. First the requirements are collected. Next the software is designed and implemented. However, the phases can always be completed in any random order without affecting the result.",
+        "teacher_marks": 5.0,
+        "page_numbers": [
+          1
+        ]
+      },
+      "feedback": {
+        "correct_concepts": [
+          "The Waterfall model works in sequential phases."
+        ],
+        "incorrect_concepts": [
+          "The phases can always be completed in any random order without affecting the result."
+        ],
+        "missing_key_points": [
+          "Sequential progression"
+        ],
+        "possible_reasons_for_marks_deduction": [
+          "The student incorrectly stated that phases can be completed in any order, contradicting the sequential nature of the Waterfall model.",
+          "The student did not explicitly mention the sequential progression of the Waterfall model."
+        ],
+        "improvement_suggestions": [
+          "Clarify that the Waterfall model follows a sequential progression of phases.",
+          "Ensure that the phases are completed in the correct order to avoid the limitation of costly late changes."
+        ],
+        "recommended_study_topics": [
+          "Sequential nature of the Waterfall model",
+          "Correct order of Waterfall phases"
+        ],
+        "relevance": "The student's answer partially covers the Waterfall model but contains an incorrect statement about the flexibility of phase order, which contradicts the sequential nature of the model. The answer should be revised to reflect the correct sequence of phases and the importance of maintaining that order to avoid costly late changes.",
+        "explanation_quality": "The student's explanation is clear but lacks the emphasis on the sequential nature of the Waterfall model and the importance of following the correct order of phases.",
+        "limitations": "The student's answer does not explicitly state the sequential progression of the Waterfall model, which is a key aspect of the Waterfall methodology.",
+        "evidence": [
+          {
+            "category": "correct_concepts",
+            "observation": "The Waterfall model works in sequential phases.",
+            "student_quote": "The Waterfall model works in sequential phases.",
+            "source_quote": "The Waterfall model organizes software work into phases.",
+            "source_id": "S3",
+            "filename": "sample-reference-notes.pdf",
+            "page": 1
+          },
+          {
+            "category": "incorrect_concepts",
+            "observation": "The phases can always be completed in any random order without affecting the result.",
+            "student_quote": "However, the phases can always be completed in any random order without affecting the result.",
+            "source_quote": "The model emphasizes an ordered progression and documented outputs.",
+            "source_id": "S3",
+            "filename": "sample-reference-notes.pdf",
+            "page": 1
+          }
+        ]
+      },
+      "sources": [
+        {
+          "resource_id": "cb7c98ce-e029-49ee-8bba-3771c25eee77",
+          "filename": "sample-question-paper.pdf",
+          "page": 1,
+          "text": "EDUNA / Original synthetic fixture - not an actual examination or student record\n1\nSOFTWARE PROJECT MANAGEMENT / DEMONSTRATION\nTest 1 - Question paper\nThis is an original typed fixture for verifying software integration. It is not an official SIT question\npaper.\n1(a). Explain the Waterfall model, including its phases and one limitation. [10 marks]\n1(b). Explain why identifying project risks early is useful. Give one example. [5 marks]\nAttempt both questions. Maximum marks: 15.",
+          "similarity": 0.676
+        },
+        {
+          "resource_id": "07698ac1-724e-4459-9ad4-48d22e1d0fcf",
+          "filename": "sample-answer-scheme.pdf",
+          "page": 1,
+          "text": "EDUNA / Original synthetic fixture - not an actual examination or student record\n1\nSOFTWARE PROJECT MANAGEMENT / DEMONSTRATION\nTest 1 - Answer scheme\n1(a) - 10 marks\nSequential, phase-oriented development: 2 marks. Requirements, design, implementation, testing,\ndeployment and maintenance: 6 marks (1 per phase). One limitation with explanation, such as costly\nchanges after requirements are fixed: 2 marks.\n1(b) - 5 marks\nIdentify uncertainty before it becomes an issue: 1 mark. Assess likelihood and impact: 1 mark. Plan\nmitigation or contingency: 2 marks. Relevant example: 1 mark.\nA correct concise answer can earn full marks. Length alone does not earn marks.",
+          "similarity": 0.577
+        },
+        {
+          "resource_id": "4d72a288-c357-4265-8c1a-d20b8c93e0b8",
+          "filename": "sample-reference-notes.pdf",
+          "page": 1,
+          "text": "EDUNA / Original synthetic fixture - not an actual examination or student record\n1\nSOFTWARE PROJECT MANAGEMENT / DEMONSTRATION\nReference notes\nSection 1 - Waterfall model\nThe Waterfall model organizes software work into phases. Requirements describe what\nstakeholders need. Design defines the solution structure. Implementation develops the software.\nTesting checks expected behavior. Deployment delivers the solution, and maintenance addresses\nissues and changes after delivery.\nThe model emphasizes an ordered progression and documented outputs. It can be useful when\nrequirements are well understood and stable. A limitation is that changes identified late may require\nrevisiting completed work and can be costly.\nSection 2 - Project risk management\nA risk is an uncertain event or condition that can affect project objectives. Early identification gives\nthe team time to assess likelihood and impact and plan a response. Mitigation reduces likelihood or\nimpact; a contingency plan defines what to do if the risk happens.\nExample: a key developer may become unavailable. Cross-training and documentation reduce\ndependency on one person. A backup staffing plan can help if the absence occurs.\nThese notes are original demonstration content. Upload your actual approved textbook for real\nevaluations.",
+          "similarity": 0.731
+        }
+      ]
+    },
+    {
+      "question": {
+        "number": "1(b)",
+        "text": "Explain why identifying project risks early is useful. Give one example.",
+        "max_marks": 5.0,
+        "expected_answer": "Identify uncertainty (1), assess likelihood and impact (1), plan mitigation or contingency (2), relevant example (1).",
+        "topic": "Project risk management"
+      },
+      "answer": {
+        "number": "1(b)",
+        "text": "Finding risks early helps the team prepare. A developer may be absent, so documentation and cross-training can reduce the impact. The team can prepare a backup staffing plan.",
+        "teacher_marks": 4.0,
+        "page_numbers": [
+          2
+        ]
+      },
+      "feedback": {
+        "correct_concepts": [
+          "Finding risks early helps the team prepare.",
+          "A developer may be absent, so documentation and cross-training can reduce the impact.",
+          "The team can prepare a backup staffing plan."
+        ],
+        "incorrect_concepts": [],
+        "missing_key_points": [
+          "Identify uncertainty before it becomes an issue."
+        ],
+        "possible_reasons_for_marks_deduction": [
+          "The student did not explicitly mention the identification of uncertainty, which is a key part of the scheme."
+        ],
+        "improvement_suggestions": [
+          "The student should include a statement about identifying uncertainty early in the project to fully address the requirements."
+        ],
+        "recommended_study_topics": [
+          "Project risk management, specifically the identification, assessment, and planning aspects."
+        ],
+        "relevance": "The student's answer is relevant to the topic of project risk management but lacks some key elements required by the marking scheme.",
+        "explanation_quality": "The student provided a practical example but did not fully explain the broader concepts of risk management as required by the scheme.",
+        "limitations": "The answer is concise and practical but does not cover all aspects of the marking scheme, particularly the identification and planning stages.",
+        "evidence": [
+          {
+            "category": "correct_concepts",
+            "observation": "Finding risks early helps the team prepare.",
+            "student_quote": "Finding risks early helps the team prepare.",
+            "source_quote": "Early identification gives the team time to assess likelihood and impact and plan a response.",
+            "source_id": "S3",
+            "filename": "sample-reference-notes.pdf",
+            "page": 1
+          },
+          {
+            "category": "correct_concepts",
+            "observation": "A developer may be absent, so documentation and cross-training can reduce the impact.",
+            "student_quote": "A developer may be absent, so documentation and cross-training can reduce the impact.",
+            "source_quote": "Example: a key developer may become unavailable. Cross-training and documentation reduce dependency on one person.",
+            "source_id": "S3",
+            "filename": "sample-reference-notes.pdf",
+            "page": 1
+          },
+          {
+            "category": "correct_concepts",
+            "observation": "The team can prepare a backup staffing plan.",
+            "student_quote": "The team can prepare a backup staffing plan.",
+            "source_quote": "A backup staffing plan can help if the absence occurs.",
+            "source_id": "S3",
+            "filename": "sample-reference-notes.pdf",
+            "page": 1
+          }
+        ]
+      },
+      "sources": [
+        {
+          "resource_id": "cb7c98ce-e029-49ee-8bba-3771c25eee77",
+          "filename": "sample-question-paper.pdf",
+          "page": 1,
+          "text": "EDUNA / Original synthetic fixture - not an actual examination or student record\n1\nSOFTWARE PROJECT MANAGEMENT / DEMONSTRATION\nTest 1 - Question paper\nThis is an original typed fixture for verifying software integration. It is not an official SIT question\npaper.\n1(a). Explain the Waterfall model, including its phases and one limitation. [10 marks]\n1(b). Explain why identifying project risks early is useful. Give one example. [5 marks]\nAttempt both questions. Maximum marks: 15.",
+          "similarity": 0.689
+        },
+        {
+          "resource_id": "07698ac1-724e-4459-9ad4-48d22e1d0fcf",
+          "filename": "sample-answer-scheme.pdf",
+          "page": 1,
+          "text": "EDUNA / Original synthetic fixture - not an actual examination or student record\n1\nSOFTWARE PROJECT MANAGEMENT / DEMONSTRATION\nTest 1 - Answer scheme\n1(a) - 10 marks\nSequential, phase-oriented development: 2 marks. Requirements, design, implementation, testing,\ndeployment and maintenance: 6 marks (1 per phase). One limitation with explanation, such as costly\nchanges after requirements are fixed: 2 marks.\n1(b) - 5 marks\nIdentify uncertainty before it becomes an issue: 1 mark. Assess likelihood and impact: 1 mark. Plan\nmitigation or contingency: 2 marks. Relevant example: 1 mark.\nA correct concise answer can earn full marks. Length alone does not earn marks.",
+          "similarity": 0.601
+        },
+        {
+          "resource_id": "4d72a288-c357-4265-8c1a-d20b8c93e0b8",
+          "filename": "sample-reference-notes.pdf",
+          "page": 1,
+          "text": "EDUNA / Original synthetic fixture - not an actual examination or student record\n1\nSOFTWARE PROJECT MANAGEMENT / DEMONSTRATION\nReference notes\nSection 1 - Waterfall model\nThe Waterfall model organizes software work into phases. Requirements describe what\nstakeholders need. Design defines the solution structure. Implementation develops the software.\nTesting checks expected behavior. Deployment delivers the solution, and maintenance addresses\nissues and changes after delivery.\nThe model emphasizes an ordered progression and documented outputs. It can be useful when\nrequirements are well understood and stable. A limitation is that changes identified late may require\nrevisiting completed work and can be costly.\nSection 2 - Project risk management\nA risk is an uncertain event or condition that can affect project objectives. Early identification gives\nthe team time to assess likelihood and impact and plan a response. Mitigation reduces likelihood or\nimpact; a contingency plan defines what to do if the risk happens.\nExample: a key developer may become unavailable. Cross-training and documentation reduce\ndependency on one person. A backup staffing plan can help if the absence occurs.\nThese notes are original demonstration content. Upload your actual approved textbook for real\nevaluations.",
+          "similarity": 0.709
+        }
+      ]
+    }
+  ],
+  "total_marks": 9,
+  "maximum_marks": 15,
+  "chat_response": "You might have lost marks in question 1(a) because your answer contained an incorrect statement about the flexibility of phase order in the Waterfall model. Specifically, you stated that the phases can be completed in any random order without affecting the result, which contradicts the sequential nature of the Waterfall model. Additionally, your answer did not explicitly mention the sequential progression of the Waterfall model, which is a key aspect of the methodology.\n\nTo improve your understanding and answer, you should focus on the following:\n\n1. **Clarify the Sequential Nature of the Waterfall Model**: Emphasize that the Waterfall model follows a strict sequence of phases, and each phase must be completed before moving on to the next. This sequential progression is a fundamental characteristic of the Waterfall model.\n\n2. **Correct Order of Phases**: Ensure that you list the phases in the correct order: requirements, design, implementation, testing, deployment, and maintenance. This will help you avoid the limitation of costly late changes.\n\nHere is a revised version of your answer:\n\n\"The Waterfall model works in a sequential progression of phases. The phases are: requirements, design, implementation, testing, deployment, and maintenance. Each phase must be completed before moving on to the next. A limitation of the Waterfall model is that changes identified late in the process can be expensive, as revisiting completed work is often required.\"\n\nTo practice, you should review the Waterfall model's phases and their correct order. Additionally, consider the limitations of the model, particularly the high cost of late changes, and how this can impact project management.\n\nYou can use the reference notes provided in \"sample-reference-notes.pdf\" on page 1 for further study. Specifically, focus on the section that discusses the Waterfall model's phases and limitations.",
+  "teacher_dashboard": {
+    "total_students": 2,
+    "submitted_students": 1,
+    "scores": [
+      {
+        "student": "Synthetic Demo Student",
+        "usn": "4SI1797004481",
+        "test": "Synthetic demonstration \u00b7 Test 1",
+        "marks": 9.0,
+        "max_marks": 15.0,
+        "percentage": 60.0
+      }
+    ],
+    "distribution": {
+      "Poor": 0,
+      "Below average": 0,
+      "Average": 1,
+      "Above average": 0
+    },
+    "concepts": [
+      [
+        "Waterfall model",
+        1
+      ],
+      [
+        "Project risk management",
+        1
+      ]
+    ],
+    "average": 60.0,
+    "highest": 60.0,
+    "lowest": 60.0,
+    "marks_note": "Teacher marks transcribed from sheets and confirmed by students; not independently teacher-verified. Latest completed submission per student/test."
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "fixture_type": "original synthetic typed examples",
+  "cases": [
+    {
+      "question": {
+        "number": "1(a)",
+        "text": "Explain the Waterfall model, including its phases and one limitation.",
+        "max_marks": 10.0,
+        "expected_answer": "Sequential progression (2). Requirements, design, implementation, testing, deployment, maintenance (6). Explain a limitation such as expensive late changes (2).",
+        "topic": "Waterfall model"
+      },
+      "answer": {
+        "number": "1(a)",
+        "text": "The Waterfall model works in sequential phases. First the requirements are collected. Next the software is designed and implemented. However, the phases can always be completed in any random order without affecting the result.",
+        "teacher_marks": 5.0,
+        "page_numbers": [
+          1
+        ]
+      },
+      "sources": [
+        {
+          "resource_id": "d7598302-fdb1-436d-9cdd-c53d89ea361d",
+          "filename": "sample-question-paper.pdf",
+          "page": 1,
+          "text": "EDUNA / Original synthetic fixture - not an actual examination or student record\n1\nSOFTWARE PROJECT MANAGEMENT / DEMONSTRATION\nTest 1 - Question paper\nThis is an original typed fixture for verifying software integration. It is not an official SIT question\npaper.\n1(a). Explain the Waterfall model, including its phases and one limitation. [10 marks]\n1(b). Explain why identifying project risks early is useful. Give one example. [5 marks]\nAttempt both questions. Maximum marks: 15.",
+          "similarity": 0.676
+        },
+        {
+          "resource_id": "1b5b0dba-2ffc-46ea-be95-e5eba4e0a597",
+          "filename": "sample-answer-scheme.pdf",
+          "page": 1,
+          "text": "EDUNA / Original synthetic fixture - not an actual examination or student record\n1\nSOFTWARE PROJECT MANAGEMENT / DEMONSTRATION\nTest 1 - Answer scheme\n1(a) - 10 marks\nSequential, phase-oriented development: 2 marks. Requirements, design, implementation, testing,\ndeployment and maintenance: 6 marks (1 per phase). One limitation with explanation, such as costly\nchanges after requirements are fixed: 2 marks.\n1(b) - 5 marks\nIdentify uncertainty before it becomes an issue: 1 mark. Assess likelihood and impact: 1 mark. Plan\nmitigation or contingency: 2 marks. Relevant example: 1 mark.\nA correct concise answer can earn full marks. Length alone does not earn marks.",
+          "similarity": 0.577
+        },
+        {
+          "resource_id": "5b7d5624-326e-4a0a-9e0a-50d532cef753",
+          "filename": "sample-reference-notes.pdf",
+          "page": 1,
+          "text": "EDUNA / Original synthetic fixture - not an actual examination or student record\n1\nSOFTWARE PROJECT MANAGEMENT / DEMONSTRATION\nReference notes\nSection 1 - Waterfall model\nThe Waterfall model organizes software work into phases. Requirements describe what\nstakeholders need. Design defines the solution structure. Implementation develops the software.\nTesting checks expected behavior. Deployment delivers the solution, and maintenance addresses\nissues and changes after delivery.\nThe model emphasizes an ordered progression and documented outputs. It can be useful when\nrequirements are well understood and stable. A limitation is that changes identified late may require\nrevisiting completed work and can be costly.\nSection 2 - Project risk management\nA risk is an uncertain event or condition that can affect project objectives. Early identification gives\nthe team time to assess likelihood and impact and plan a response. Mitigation reduces likelihood or\nimpact; a contingency plan defines what to do if the risk happens.\nExample: a key developer may become unavailable. Cross-training and documentation reduce\ndependency on one person. A backup staffing plan can help if the absence occurs.\nThese notes are original demonstration content. Upload your actual approved textbook for real\nevaluations.",
+          "similarity": 0.731
+        }
+      ]
+    },
+    {
+      "question": {
+        "number": "1(b)",
+        "text": "Explain why identifying project risks early is useful. Give one example.",
+        "max_marks": 5.0,
+        "expected_answer": "Identify uncertainty (1), assess likelihood and impact (1), plan mitigation or contingency (2), relevant example (1).",
+        "topic": "Project risk management"
+      },
+      "answer": {
+        "number": "1(b)",
+        "text": "Finding risks early helps the team prepare. A developer may be absent, so documentation and cross-training can reduce the impact. The team can prepare a backup staffing plan.",
+        "teacher_marks": 4.0,
+        "page_numbers": [
+          2
+        ]
+      },
+      "sources": [
+        {
+          "resource_id": "d7598302-fdb1-436d-9cdd-c53d89ea361d",
+          "filename": "sample-question-paper.pdf",
+          "page": 1,
+          "text": "EDUNA / Original synthetic fixture - not an actual examination or student record\n1\nSOFTWARE PROJECT MANAGEMENT / DEMONSTRATION\nTest 1 - Question paper\nThis is an original typed fixture for verifying software integration. It is not an official SIT question\npaper.\n1(a). Explain the Waterfall model, including its phases and one limitation. [10 marks]\n1(b). Explain why identifying project risks early is useful. Give one example. [5 marks]\nAttempt both questions. Maximum marks: 15.",
+          "similarity": 0.689
+        },
+        {
+          "resource_id": "1b5b0dba-2ffc-46ea-be95-e5eba4e0a597",
+          "filename": "sample-answer-scheme.pdf",
+          "page": 1,
+          "text": "EDUNA / Original synthetic fixture - not an actual examination or student record\n1\nSOFTWARE PROJECT MANAGEMENT / DEMONSTRATION\nTest 1 - Answer scheme\n1(a) - 10 marks\nSequential, phase-oriented development: 2 marks. Requirements, design, implementation, testing,\ndeployment and maintenance: 6 marks (1 per phase). One limitation with explanation, such as costly\nchanges after requirements are fixed: 2 marks.\n1(b) - 5 marks\nIdentify uncertainty before it becomes an issue: 1 mark. Assess likelihood and impact: 1 mark. Plan\nmitigation or contingency: 2 marks. Relevant example: 1 mark.\nA correct concise answer can earn full marks. Length alone does not earn marks.",
+          "similarity": 0.601
+        },
+        {
+          "resource_id": "5b7d5624-326e-4a0a-9e0a-50d532cef753",
+          "filename": "sample-reference-notes.pdf",
+          "page": 1,
+          "text": "EDUNA / Original synthetic fixture - not an actual examination or student record\n1\nSOFTWARE PROJECT MANAGEMENT / DEMONSTRATION\nReference notes\nSection 1 - Waterfall model\nThe Waterfall model organizes software work into phases. Requirements describe what\nstakeholders need. Design defines the solution structure. Implementation develops the software.\nTesting checks expected behavior. Deployment delivers the solution, and maintenance addresses\nissues and changes after delivery.\nThe model emphasizes an ordered progression and documented outputs. It can be useful when\nrequirements are well understood and stable. A limitation is that changes identified late may require\nrevisiting completed work and can be costly.\nSection 2 - Project risk management\nA risk is an uncertain event or condition that can affect project objectives. Early identification gives\nthe team time to assess likelihood and impact and plan a response. Mitigation reduces likelihood or\nimpact; a contingency plan defines what to do if the risk happens.\nExample: a key developer may become unavailable. Cross-training and documentation reduce\ndependency on one person. A backup staffing plan can help if the absence occurs.\nThese notes are original demonstration content. Upload your actual approved textbook for real\nevaluations.",
+          "similarity": 0.709
+        }
+      ]
+    }
+  ]
+}

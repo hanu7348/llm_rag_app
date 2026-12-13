@@ -1,0 +1,15 @@
+fastapi>=0.115,<0.116
+uvicorn[standard]>=0.34,<0.35
+pymongo>=4.11,<5
+pydantic-settings>=2.8,<2.9
+python-multipart>=0.0.20,<0.1
+PyJWT>=2.10,<3
+bcrypt>=4.2,<5
+httpx>=0.28,<0.29
+PyMuPDF>=1.25,<1.26
+python-docx>=1.1,<2
+numpy>=1.26,<2.1
+faiss-cpu>=1.9,<1.11
+email-validator>=2.2,<3
+pytest>=8.3,<9
+mongomock>=4.3,<5
